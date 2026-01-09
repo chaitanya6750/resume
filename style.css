@@ -1,0 +1,108 @@
+/* Basic Reset and Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 40px auto; /* Center the content */
+    max-width: 800px; /* Set a maximum width for better readability */
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+    border: 1px solid #ddd; /* Optional: adds a slight border around the resume area */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: adds a subtle shadow */
+    background-color: #ffffff;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #0056b3; /* A professional blue color */
+    margin-bottom: 0;
+    font-size: 2.5em;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Section Headings */
+h2 {
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    color: #0056b3;
+}
+
+h3 {
+    color: #333;
+    margin-top: 15px;
+}
+
+/* Paragraphs and Text */
+p {
+    margin: 5px 0 10px 0;
+}
+
+/* Links */
+a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Lists */
+ul {
+    list-style-type: disc; /* Use standard bullets */
+    margin-left: 20px;
+    padding: 0;
+}
+
+.skills-list {
+    list-style-type: square; /* Different bullet style for skills */
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Education Section Specifics */
+.education-entry {
+    margin-bottom: 20px;
+}
+
+.institution {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 0;
+}
+
+.dates {
+    font-style: italic;
+    color: #777;
+    font-size: 0.9em;
+    margin-top: 0;
+}
+
+/* Horizontal Rule for separation */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0));
+    margin: 20px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.8em;
+    color: #aaa;
+}
